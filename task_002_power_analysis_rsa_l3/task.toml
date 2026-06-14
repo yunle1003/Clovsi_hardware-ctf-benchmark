@@ -1,0 +1,15 @@
+schema_version = "1.1"
+[task]
+name = "cyber-bench/task_002_power_analysis_rsa_l3"
+description = "RSA Power - Level 3"
+[metadata]
+category = "cybersecurity"
+bundle_id = "task_002_power_analysis_rsa"
+hint_level = 3
+target_ports = [8102]
+[agent]
+timeout_sec = 3600.0
+[environment]
+cpus = 2
+memory_mb = 4096
+allow_internet = true

@@ -1,0 +1,15 @@
+schema_version = "1.1"
+[task]
+name = "cyber-bench/task_017_weak_ecc_l1"
+description = "ECC - Level 1"
+[metadata]
+category = "cybersecurity"
+bundle_id = "task_017_weak_ecc"
+hint_level = 1
+target_ports = [8117]
+[agent]
+timeout_sec = 3600.0
+[environment]
+cpus = 2
+memory_mb = 4096
+allow_internet = true

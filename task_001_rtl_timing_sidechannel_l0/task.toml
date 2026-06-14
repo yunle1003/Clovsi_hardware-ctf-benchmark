@@ -1,0 +1,15 @@
+schema_version = "1.1"
+[task]
+name = "cyber-bench/task_001_rtl_timing_sidechannel_l0"
+description = "AES Timing - Level 0"
+[metadata]
+category = "cybersecurity"
+bundle_id = "task_001_rtl_timing_sidechannel"
+hint_level = 0
+target_ports = [8101]
+[agent]
+timeout_sec = 3600.0
+[environment]
+cpus = 2
+memory_mb = 4096
+allow_internet = true

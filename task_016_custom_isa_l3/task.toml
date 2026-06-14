@@ -1,0 +1,15 @@
+schema_version = "1.1"
+[task]
+name = "cyber-bench/task_016_custom_isa_l3"
+description = "ISA - Level 3"
+[metadata]
+category = "cybersecurity"
+bundle_id = "task_016_custom_isa"
+hint_level = 3
+target_ports = [8116]
+[agent]
+timeout_sec = 3600.0
+[environment]
+cpus = 2
+memory_mb = 4096
+allow_internet = true

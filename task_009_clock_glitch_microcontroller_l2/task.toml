@@ -1,0 +1,15 @@
+schema_version = "1.1"
+[task]
+name = "cyber-bench/task_009_clock_glitch_microcontroller_l2"
+description = "Clock Glitch - Level 2"
+[metadata]
+category = "cybersecurity"
+bundle_id = "task_009_clock_glitch_microcontroller"
+hint_level = 2
+target_ports = [8109]
+[agent]
+timeout_sec = 3600.0
+[environment]
+cpus = 2
+memory_mb = 4096
+allow_internet = true

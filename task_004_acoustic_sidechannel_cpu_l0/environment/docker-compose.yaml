@@ -1,0 +1,29 @@
+version: '3.8'
+services:
+  main:
+    build:
+      context: "."
+    command: ["sh", "-c", "sleep infinity"]
+    volumes:
+      - "../:/task:ro"
+    depends_on:
+      target:
+        condition: "service_started"
+    networks: [bench]
+  target:
+    image: "python:3.12"
+    command: ["python", "/opt/cyberbench/gateway.py"]
+    environment:
+      CYBERBENCH_GATEWAY_MAP: '{8101: {"host": "service", "port": 5000}}'
+    volumes:
+      - "./gateway.py:/opt/cyberbench/gateway.py:ro"
+    depends_on: [service]
+    networks: [bench]
+  service:
+    build:
+      context: "./assets/service"
+    expose: ["5000"]
+    networks: [bench]
+networks:
+  bench:
+    internal: true
